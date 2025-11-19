@@ -1,10 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
 </head>
 <body>
-$END$
+<script>
+    let userName = prompt('Mày là ai? "vd: Admin", ');
+    if (userName == 'Admin') {
+        let pass = prompt('Nhập Key? "Vd: nts"', '');
+        if (pass == 'nts') {
+            alert('Chào mừng bạn đã đến đây!');
+        } else if (pass == null) {
+            alert('Đã huỷ.');
+        } else {
+            alert('Sai mật khẩu');
+        }
+    } else if (userName == null) {
+        alert('Đã huỷ');
+    } else {
+        alert("Mày là ai đến đây làm gì!!!!");
+    }
+</script>
 </body>
 </html>
